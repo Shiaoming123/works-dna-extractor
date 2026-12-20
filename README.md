@@ -106,7 +106,7 @@ works-dna-extractor/
 │   ├── corpus-batch-analysis.md          # 大规模语料批量分析
 │   └── wsl-powershell-file-access.md     # WSL 环境技巧
 ├── README.md
-└── LICENSE (MIT)
+└── LICENSE (MITNC-1.0)
 ```
 
 ## 核心能力
@@ -128,7 +128,7 @@ works-dna-extractor/
 
 ## 许可证
 
-MIT License — 随便用，包括商用。
+[MITNC-1.0](LICENSE) 允许符合条款的使用者商用、修改和再分发。针对 Anthropic 的限制见第 2 条。
 
 ## 致谢
 
